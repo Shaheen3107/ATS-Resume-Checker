@@ -46,7 +46,7 @@ and semantic understanding.
 ## 🏃 Run Locally
 
 **Clone the repo:**
-git clone https://github.com/Shaheen3107/ats-resume-checker.git
+git clone https://github.com/Shaheen3107/ATS-Resume-Checker
 cd ats-resume-checker
 
 **Create virtual environment:**
