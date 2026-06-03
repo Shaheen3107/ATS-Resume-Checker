@@ -5,10 +5,10 @@ how well your resume matches a job description using both keyword matching
 and semantic understanding.
 
 ## 🚀 Live Demo
-[Click here to try it](YOUR_STREAMLIT_LINK_HERE)
+(https://ats-resume-checker-mjadufhm5epfs4rqp9rsbc.streamlit.app/)
 
 ## 📸 Screenshot
-![ATS Resume Checker](screenshot.png)
+[ATS Resume Checker](screenshot.png)
 
 ## 🔍 How It Works
 1. Upload your resume as PDF
@@ -46,26 +46,19 @@ and semantic understanding.
 ## 🏃 Run Locally
 
 **Clone the repo:**
-```bash
-git clone https://github.com/YOUR_USERNAME/ats-resume-checker.git
+git clone https://github.com/Shaheen3107/ats-resume-checker.git
 cd ats-resume-checker
-```
 
 **Create virtual environment:**
-```bash
 python -m venv venv
 venv\Scripts\activate
-```
 
 **Install dependencies:**
-```bash
 pip install -r requirements.txt
-```
 
 **Run the app:**
-```bash
 python -m streamlit run app.py
-```
+
 
 ## 📦 Requirements
 streamlit
@@ -81,7 +74,7 @@ torch
 ## 👤 Author
 Shaheen Akram
 - GitHub: [@Shaheen3107](https://github.com/Shaheen3107)
-- LinkedIn: YOUR_LINKEDIN_HERE
+- LinkedIn: www.linkedin.com/in/shaheen-akram-232696a3
 
 ## 📝 Project Highlights
 - Built end-to-end NLP pipeline from scratch
